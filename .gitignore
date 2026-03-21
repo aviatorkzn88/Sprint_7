@@ -205,3 +205,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Игнорируем временные результаты Allure (JSON/XML)
+allure_results/
+
+# Игнорируем виртуальное окружение Python (если оно в папке проекта)
+venv/
+.venv/
+env/
+
+# Игнорируем кэш Pytest и Python
+__pycache__/
+.pytest_cache/
+
+# Игнорируем файлы настроек IDE
+.idea/
+.vscode/
